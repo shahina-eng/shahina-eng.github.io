@@ -7,308 +7,421 @@
 
 <title>Shahina Muthukumar | Data & Business Analyst</title>
 
-<meta name="description" content="Shahina Muthukumar's professional portfolio showcasing Business Intelligence, Data Analytics, Power BI, SQL and Python.">
+<meta name="description" content="Shahina Muthukumar's professional portfolio showcasing Data Analytics, Business Intelligence, Power BI, SQL and Business Analysis.">
 
 <style>
+:root {
+  --bg: #090d1a;
+  --surface: #11182b;
+  --surface2: #171f35;
+  --purple: #a78bfa;
+  --purple2: #8055d9;
+  --white: #f4f5fc;
+  --muted: #aeb5ca;
+  --border: #2a3451;
+}
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Inter, Arial, sans-serif;
-    background: #090d1a;
-    color: #f4f5fc;
-    line-height: 1.7;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
 /* NAVIGATION */
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 9%;
-    background: #0d1324;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    border-bottom: 1px solid #252b42;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 9%;
+  background: rgba(13,19,36,0.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(15px);
 }
 
 .logo {
-    font-size: 22px;
-    font-weight: 800;
-    color: #a78bfa;
-    letter-spacing: 1px;
+  color: var(--purple);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
 
-nav a {
-    color: #c5c9dc;
-    text-decoration: none;
-    margin-left: 22px;
-    font-size: 14px;
-    transition: 0.3s;
+.nav-links {
+  display: flex;
+  gap: 25px;
 }
 
-nav a:hover {
-    color: #a78bfa;
+.nav-links a {
+  color: #c5c9dc;
+  font-size: 14px;
+  transition: .3s;
 }
 
-/* HERO SECTION */
+.nav-links a:hover {
+  color: var(--purple);
+}
+
+/* HERO */
 
 .hero {
-    padding: 100px 10%;
-    background:
+  min-height: 690px;
+  padding: 100px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  background:
     radial-gradient(
-        ellipse at 80% 20%,
-        #35205d 0%,
-        transparent 45%
+      ellipse at 80% 25%,
+      #35205d 0%,
+      transparent 48%
     );
 }
 
 .hero-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
-    max-width: 1250px;
-    margin: auto;
-}
-
-.hero-text {
-    flex: 1;
+  max-width: 650px;
 }
 
 .tag {
-    color: #a78bfa;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: 600;
+  color: var(--purple);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .hero h1 {
-    font-size: clamp(40px, 6vw, 68px);
-    line-height: 1.15;
-    margin: 22px 0;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.13;
+  margin: 22px 0;
+  letter-spacing: -2px;
 }
 
 .hero h1 span {
-    color: #a78bfa;
+  color: var(--purple);
 }
 
 .hero h2 {
-    font-size: 23px;
-    color: #c7cbe0;
-    font-weight: 500;
+  font-size: 23px;
+  color: #c7cbe0;
+  font-weight: 500;
 }
 
 .hero p {
-    max-width: 650px;
-    color: #aeb5ca;
-    margin: 22px 0;
+  color: var(--muted);
+  margin: 22px 0;
+  max-width: 600px;
+  font-size: 16px;
 }
-
-.profile-photo {
-    width: 290px;
-    height: 360px;
-    object-fit: cover;
-    object-position: center 25%;
-    border-radius: 22px;
-    border: 3px solid #a78bfa;
-    box-shadow: 0 15px 50px #8055d944;
-    flex-shrink: 0;
-}
-
-/* BUTTONS */
 
 .btn {
-    display: inline-block;
-    padding: 12px 24px;
-    border-radius: 9px;
-    background: #8055d9;
-    color: white;
-    text-decoration: none;
-    margin: 10px 10px 0 0;
-    transition: 0.3s;
-    border: 1px solid #8055d9;
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 9px;
+  background: var(--purple2);
+  color: white;
+  margin: 12px 10px 0 0;
+  transition: .3s;
+  border: 1px solid var(--purple2);
 }
 
 .btn:hover {
-    background: #a78bfa;
-    border-color: #a78bfa;
-    transform: translateY(-3px);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #8055d955;
 }
 
 .btn.outline {
-    background: transparent;
-    border: 1px solid #8055d9;
-    color: white;
+  background: transparent;
+  border-color: var(--purple);
 }
 
-/* GENERAL SECTIONS */
+/* 3D PROFILE IMAGE */
+
+.portrait-scene {
+  width: 340px;
+  height: 430px;
+  flex-shrink: 0;
+  perspective: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  border-radius: 25px;
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.portrait-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 27px;
+  background: linear-gradient(
+    135deg,
+    #c4a9ff,
+    #35205d,
+    #8055d9,
+    #171f35
+  );
+  z-index: -1;
+  transform: translateZ(-10px);
+}
+
+.portrait-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 25px;
+  background: linear-gradient(
+    125deg,
+    transparent 25%,
+    rgba(255,255,255,.25) 45%,
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+
+.portrait-card:hover::after {
+  opacity: 1;
+}
+
+.portrait-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 25px;
+  display: block;
+  border: 2px solid #a78bfa55;
+  transform: translateZ(25px);
+  box-shadow: 0 25px 70px rgba(0,0,0,.45);
+}
+
+/* SECTIONS */
 
 section {
-    padding: 75px 10%;
-    max-width: 1450px;
-    margin: auto;
+  padding: 85px 10%;
 }
 
 .section-title {
-    font-size: 30px;
-    margin-bottom: 28px;
+  font-size: 32px;
+  margin-bottom: 30px;
 }
 
 .section-title span {
-    color: #a78bfa;
+  color: var(--purple);
 }
 
 .about {
-    color: #b9c0d5;
-    max-width: 900px;
+  max-width: 900px;
+  color: var(--muted);
+  font-size: 16px;
 }
 
 /* SKILLS */
 
 .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
 }
 
 .chip {
-    padding: 10px 18px;
-    background: #171e34;
-    border: 1px solid #303957;
-    border-radius: 30px;
-    color: #d8d9ed;
-    font-size: 14px;
-    transition: 0.3s;
+  padding: 11px 19px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  color: #dedcf3;
+  font-size: 14px;
+  transition: .3s;
 }
 
 .chip:hover {
-    border-color: #a78bfa;
-    color: #a78bfa;
+  border-color: var(--purple);
+  transform: translateY(-4px);
+  color: var(--purple);
 }
 
-/* PROJECTS AND EXPERIENCE */
+/* CARDS */
 
 .grid {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(240px, 1fr)
+  );
+  gap: 22px;
 }
 
 .card {
-    background: linear-gradient(
-        145deg,
-        #171e34,
-        #101629
-    );
-    border: 1px solid #2a3451;
-    border-radius: 15px;
-    padding: 25px;
-    transition: 0.3s;
+  background: linear-gradient(
+    145deg,
+    #171e34,
+    #101629
+  );
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 27px;
+  transition: .3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    border-color: #9874ec;
+  transform: translateY(-7px);
+  border-color: var(--purple);
+  box-shadow: 0 15px 40px #0005;
 }
 
 .card h3 {
-    color: #c4a9ff;
-    margin-bottom: 10px;
+  color: #c4a9ff;
+  margin-bottom: 12px;
+  font-size: 19px;
 }
 
 .card p {
-    color: #aeb6ca;
-    font-size: 14px;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .date {
-    color: #a78bfa;
-    font-size: 12px;
-    margin-bottom: 8px;
-    letter-spacing: 1px;
-}
-
-/* EDUCATION */
-
-.education-card {
-    background: #171e34;
-    border: 1px solid #2a3451;
-    padding: 30px;
-    border-radius: 15px;
-}
-
-.education-card h3 {
-    color: #c4a9ff;
-    margin-bottom: 5px;
-}
-
-.education-card p {
-    color: #b9c0d5;
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
 }
 
 /* CONTACT */
 
-#contact p {
-    color: #b9c0d5;
-    margin-bottom: 8px;
+.contact-card {
+  background: linear-gradient(
+    120deg,
+    #171e34,
+    #251943
+  );
+  border: 1px solid var(--border);
+  padding: 40px;
+  border-radius: 18px;
 }
+
+.contact-card p {
+  color: var(--muted);
+  margin: 10px 0;
+}
+
+.contact-card a:not(.btn) {
+  color: var(--purple);
+}
+
+/* FOOTER */
 
 footer {
-    text-align: center;
-    padding: 30px;
-    background: #0d1324;
-    color: #939bb4;
-    border-top: 1px solid #252b42;
+  text-align: center;
+  padding: 30px;
+  background: #0d1324;
+  color: #939bb4;
+  border-top: 1px solid var(--border);
 }
 
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
-@media(max-width: 750px) {
+@media(max-width: 850px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 75px 7%;
+    gap: 45px;
+  }
 
-    nav {
-        padding: 17px 6%;
-        flex-wrap: wrap;
-        gap: 12px;
-    }
+  .hero-content {
+    max-width: 100%;
+  }
 
-    nav a {
-        margin: 0 10px 0 0;
-        font-size: 12px;
-    }
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
 
-    .hero {
-        padding: 65px 7%;
-    }
+  .portrait-scene {
+    width: 270px;
+    height: 340px;
+  }
 
-    .hero-content {
-        flex-direction: column-reverse;
-        align-items: flex-start;
-        gap: 30px;
-    }
+  section {
+    padding: 65px 7%;
+  }
+}
 
-    .profile-photo {
-        width: 210px;
-        height: 260px;
-    }
+@media(max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 5%;
+  }
 
-    .hero h1 {
-        font-size: 42px;
-    }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
 
-    section {
-        padding: 55px 7%;
-    }
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .hero h2 {
+    font-size: 19px;
+  }
+
+  .portrait-scene {
+    width: 230px;
+    height: 295px;
+  }
+
+  .contact-card {
+    padding: 25px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
 }
 </style>
 </head>
@@ -318,65 +431,70 @@ footer {
 <!-- NAVIGATION -->
 
 <nav>
-    <div class="logo">SHAHINA.</div>
+  <div class="logo">SHAHINA.</div>
 
-    <div>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-    </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
 </nav>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <header class="hero">
 
-    <div class="hero-content">
+  <div class="hero-content">
 
-        <div class="hero-text">
+    <div class="tag">
+      DATA • BUSINESS • TECHNOLOGY
+    </div>
 
-            <div class="tag">
-                DATA • BUSINESS • TECHNOLOGY
-            </div>
+    <h1>
+      Hi, I'm <span>Shahina</span><br>
+      Muthukumar.
+    </h1>
 
-            <h1>
-                Hi, I'm <span>Shahina</span><br>
-                Muthukumar.
-            </h1>
+    <h2>
+      Business Intelligence & Data Analyst
+    </h2>
 
-            <h2>
-                Business Intelligence & Data Analyst
-            </h2>
+    <p>
+      I transform complex data into meaningful insights
+      and business requirements into practical solutions.
+      Passionate about analytics, business intelligence
+      and technology.
+    </p>
 
-            <p>
-                I transform complex data into meaningful
-                insights and business requirements into
-                practical solutions. Passionate about
-                analytics, business intelligence and technology.
-            </p>
+    <a class="btn" href="#projects">
+      Explore My Work ↗
+    </a>
 
-            <a class="btn" href="#projects">
-                Explore My Work ↗
-            </a>
+    <a class="btn outline"
+       href="https://www.linkedin.com/in/shahinamuthukumar"
+       target="_blank"
+       rel="noopener noreferrer">
+      LinkedIn ↗
+    </a>
 
-            <a class="btn outline"
-               href="https://www.linkedin.com/in/shahinamuthukumar"
-               target="_blank"
-               rel="noopener noreferrer">
-                LinkedIn ↗
-            </a>
+  </div>
 
-        </div>
+  <!-- 3D PORTRAIT -->
 
-        <img
-            src="Photo.png"
-            alt="Shahina Muthukumar"
-            class="profile-photo"
-        >
+  <div class="portrait-scene" id="portraitScene">
+
+    <div class="portrait-card" id="portraitCard">
+
+      <img
+        src="Photo.png"
+        alt="Shahina Muthukumar professional portrait"
+      >
 
     </div>
+
+  </div>
 
 </header>
 
@@ -384,23 +502,22 @@ footer {
 
 <section id="about">
 
-    <h2 class="section-title">
-        About <span>Me</span>
-    </h2>
+  <h2 class="section-title">
+    About <span>Me</span>
+  </h2>
 
-    <p class="about">
-        I am a Master of Analytics graduate from RMIT
-        University, Melbourne, with professional experience
-        across Business Intelligence, Data Analytics and
-        Software Development.
+  <p class="about">
+    I am a Master of Analytics graduate from RMIT University,
+    Melbourne, with professional experience across Business
+    Intelligence, Data Analytics and Software Development.
 
-        I have worked on Power BI dashboards, reporting
-        automation, stakeholder requirements, data validation
-        and software delivery.
+    I have worked on Power BI dashboards, reporting automation,
+    stakeholder requirements, data validation and software
+    delivery.
 
-        I enjoy turning business challenges into
-        data-driven solutions.
-    </p>
+    I enjoy turning business challenges into data-driven
+    solutions that help organisations make informed decisions.
+  </p>
 
 </section>
 
@@ -408,26 +525,27 @@ footer {
 
 <section id="skills">
 
-    <h2 class="section-title">
-        Technical <span>Skills</span>
-    </h2>
+  <h2 class="section-title">
+    Technical <span>Skills</span>
+  </h2>
 
-    <div class="chips">
-
-        <span class="chip">Power BI</span>
-        <span class="chip">SQL</span>
-        <span class="chip">Python</span>
-        <span class="chip">Excel</span>
-        <span class="chip">R Programming</span>
-        <span class="chip">Qlik Sense</span>
-        <span class="chip">Metabase</span>
-        <span class="chip">DAX</span>
-        <span class="chip">Angular</span>
-        <span class="chip">TypeScript</span>
-        <span class="chip">Jira</span>
-        <span class="chip">Business Analysis</span>
-
-    </div>
+  <div class="chips">
+    <span class="chip">Power BI</span>
+    <span class="chip">SQL</span>
+    <span class="chip">Python</span>
+    <span class="chip">Excel</span>
+    <span class="chip">R Programming</span>
+    <span class="chip">Qlik Sense</span>
+    <span class="chip">Metabase</span>
+    <span class="chip">DAX</span>
+    <span class="chip">Angular</span>
+    <span class="chip">TypeScript</span>
+    <span class="chip">JavaScript</span>
+    <span class="chip">Jira</span>
+    <span class="chip">Business Analysis</span>
+    <span class="chip">Data Visualisation</span>
+    <span class="chip">Agile SDLC</span>
+  </div>
 
 </section>
 
@@ -435,67 +553,42 @@ footer {
 
 <section id="projects">
 
-    <h2 class="section-title">
-        Featured <span>Projects</span>
-    </h2>
+  <h2 class="section-title">
+    Featured <span>Projects</span>
+  </h2>
 
-    <div class="grid">
+  <div class="grid">
 
-        <article class="card">
+    <article class="card">
+      <div class="date">POWER BI • DATA VISUALISATION</div>
+      <h3>01. BI Dashboard Suite</h3>
+      <p>
+        Interactive dashboard development and performance
+        visualisation using Power BI and R Shiny, including
+        business metrics and Spotify music trends.
+      </p>
+    </article>
 
-            <h3>01. BI Dashboard Suite</h3>
+    <article class="card">
+      <div class="date">SQL • EXCEL</div>
+      <h3>02. Database & Reporting</h3>
+      <p>
+        Relational database design using source data,
+        data transformation, SQL queries and custom reporting.
+      </p>
+    </article>
 
-            <p>
-                Interactive dashboard development and
-                performance visualisation using Power BI
-                and R Shiny, including business metrics
-                and Spotify music trends.
-            </p>
+    <article class="card">
+      <div class="date">POWER BI • DATA ANALYSIS</div>
+      <h3>03. Performance Analytics</h3>
+      <p>
+        Performance dashboard development for the
+        Australian Institute of Family Studies, supporting
+        reporting and business decision-making.
+      </p>
+    </article>
 
-            <p class="date">
-                POWER BI • R SHINY
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>02. Database & Reporting</h3>
-
-            <p>
-                Relational database design using Excel
-                source data, data transformation,
-                SQL queries and custom reporting.
-            </p>
-
-            <p class="date">
-                SQL • EXCEL
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <h3>03. Performance Analytics</h3>
-
-            <p>
-                Capstone experience focused on performance
-                dashboard development for the Australian
-                Institute of Family Studies.
-            </p>
-
-            <p class="date">
-                POWER BI • DATA ANALYSIS
-            </p>
-
-        </article>
-
-    </div>
-
-    <p style="color:#929bb5;margin-top:20px;font-size:13px">
-        Detailed project documentation and demonstrations
-        will be added as projects are completed.
-    </p>
+  </div>
 
 </section>
 
@@ -503,64 +596,49 @@ footer {
 
 <section id="experience">
 
-    <h2 class="section-title">
-        Professional <span>Experience</span>
-    </h2>
+  <h2 class="section-title">
+    Professional <span>Experience</span>
+  </h2>
 
-    <div class="grid">
+  <div class="grid">
 
-        <article class="card">
+    <article class="card">
+      <div class="date">MAY – OCTOBER 2025</div>
+      <h3>Business Analyst (BI Focus)</h3>
+      <p>Australian Institute of Family Studies</p>
+      <br>
+      <p>
+        Developed four Power BI dashboards with 20+ performance
+        measures, gathered stakeholder requirements and supported
+        data governance improvements.
+      </p>
+    </article>
 
-            <div class="date">6 MONTHS</div>
+    <article class="card">
+      <div class="date">FEBRUARY 2022 – DECEMBER 2023</div>
+      <h3>Software Developer / Program Analyst</h3>
+      <p>Cognizant</p>
+      <br>
+      <p>
+        Contributed to Angular and TypeScript application
+        development, requirements analysis, test cases
+        and user acceptance testing.
+      </p>
+    </article>
 
-            <h3>Business Analyst</h3>
+    <article class="card">
+      <div class="date">JANUARY 2021 – JANUARY 2022</div>
+      <h3>Data Analyst</h3>
+      <p>TLX Tech Solutions</p>
+      <br>
+      <p>
+        Created Metabase and Qlik Sense dashboards,
+        automated Excel reporting and analysed
+        logistics performance KPIs.
+      </p>
+    </article>
 
-            <p>
-                Australian Institute of Family Studies
-            </p>
-
-            <p>
-                Developed four Power BI dashboards with
-                20+ performance measures, gathered
-                stakeholder requirements and supported
-                data governance improvements.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <div class="date">1 YEAR 10 MONTHS</div>
-
-            <h3>Software Developer / Program Analyst</h3>
-
-            <p>Cognizant</p>
-
-            <p>
-                Contributed to an Angular and TypeScript
-                chatbot UI, requirements analysis,
-                test cases and UAT.
-            </p>
-
-        </article>
-
-        <article class="card">
-
-            <div class="date">1 YEAR</div>
-
-            <h3>Data Analyst</h3>
-
-            <p>TLX Tech Solutions</p>
-
-            <p>
-                Created five Metabase and Qlik Sense
-                dashboards, automated Excel reporting
-                and analysed logistics KPIs.
-            </p>
-
-        </article>
-
-    </div>
+  </div>
 
 </section>
 
@@ -568,35 +646,28 @@ footer {
 
 <section id="education">
 
-    <h2 class="section-title">
-        Education & <span>Certifications</span>
-    </h2>
+  <h2 class="section-title">
+    Education & <span>Certifications</span>
+  </h2>
 
-    <div class="education-card">
+  <div class="card">
 
-        <h3>Master of Analytics</h3>
+    <h3>Master of Analytics</h3>
+    <p>RMIT University, Melbourne | 2024–2025</p>
 
-        <p>RMIT University, Melbourne | 2024–2025</p>
+    <br>
 
-        <br>
+    <h3>Bachelor of Engineering</h3>
+    <p>Electronics & Communication | 2017–2021</p>
 
-        <h3>Bachelor of Engineering</h3>
+    <br>
 
-        <p>
-            Electronics & Communication |
-            2017–2021
-        </p>
+    <p>
+      Add your verified professional certifications
+      and training credentials here.
+    </p>
 
-        <br>
-
-        <p>
-            Certifications: Business Analysis Fundamentals,
-            Power BI Data Analyst Learning Path,
-            SQL Certificate, Scrum Fundamentals
-            and Azure Fundamentals.
-        </p>
-
-    </div>
+  </div>
 
 </section>
 
@@ -604,42 +675,103 @@ footer {
 
 <section id="contact">
 
-    <h2 class="section-title">
-        Let's <span>Connect</span>
-    </h2>
+  <h2 class="section-title">
+    Let's <span>Connect</span>
+  </h2>
+
+  <div class="contact-card">
 
     <p>
-        Interested in analytics, business intelligence
-        and data-driven opportunities in Melbourne.
+      Interested in analytics, business intelligence
+      and data-driven opportunities in Melbourne.
     </p>
 
     <p>
-        Email: shahinamuthukumar@gmail.com
+      Email:
+      <a href="mailto:shahinamuthukumar@gmail.com">
+        shahinamuthukumar@gmail.com
+      </a>
     </p>
 
     <p>
-        GitHub: github.com/shahina-eng
+      GitHub:
+      <a href="https://github.com/shahina-eng"
+         target="_blank"
+         rel="noopener noreferrer">
+        github.com/shahina-eng
+      </a>
+    </p>
+
+    <p>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/shahinamuthukumar"
+         target="_blank"
+         rel="noopener noreferrer">
+        View LinkedIn Profile ↗
+      </a>
     </p>
 
     <a class="btn"
        href="mailto:shahinamuthukumar@gmail.com">
-        Contact Me ↗
+      Contact Me ↗
     </a>
 
-    <a class="btn outline"
-       href="https://www.linkedin.com/in/shahinamuthukumar"
-       target="_blank"
-       rel="noopener noreferrer">
-        LinkedIn ↗
-    </a>
+  </div>
 
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-    © 2026 Shahina Muthukumar | Analytics Portfolio
+  © 2026 Shahina Muthukumar | Analytics Portfolio
 </footer>
+
+<!-- 3D HOVER ANIMATION -->
+
+<script>
+
+const scene = document.getElementById("portraitScene");
+const card = document.getElementById("portraitCard");
+
+const reduceMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+if (scene && card && !reduceMotion) {
+
+  scene.addEventListener("pointermove", (event) => {
+
+    if (event.pointerType !== "mouse") return;
+
+    const rect = scene.getBoundingClientRect();
+
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+
+    const rotateY = ((x - centerX) / centerX) * 15;
+    const rotateX = -((y - centerY) / centerY) * 15;
+
+    card.style.transform =
+      `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.04,1.04,1.04)`;
+
+    card.style.boxShadow =
+      `${-rotateY * 1.5}px ${rotateX * 1.5}px 40px rgba(128,85,217,0.25)`;
+
+  });
+
+  scene.addEventListener("pointerleave", () => {
+
+    card.style.transform =
+      "rotateX(0deg) rotateY(0deg) scale3d(1,1,1)";
+
+    card.style.boxShadow = "none";
+
+  });
+
+}
+
+</script>
 
 </body>
 </html>
