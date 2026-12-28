@@ -2,183 +2,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shahina | Data & Business Analyst</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f8fc;
-            color: #202b3c;
-            line-height: 1.7;
-        }
-
-        header {
-            background: #14243b;
-            color: white;
-            padding: 25px 8%;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-        }
-
-        .hero {
-            padding: 100px 8%;
-            background: #e9eff9;
-        }
-
-        .hero h1 {
-            font-size: 46px;
-            margin-bottom: 12px;
-        }
-
-        .hero h2 {
-            color: #315c9b;
-            margin-bottom: 18px;
-        }
-
-        .hero p {
-            max-width: 650px;
-        }
-
-        .section {
-            padding: 65px 8%;
-        }
-
-        .section h2 {
-            margin-bottom: 20px;
-        }
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .skills span {
-            background: white;
-            padding: 12px 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px #00000010;
-        }
-
-        .project {
-            background: white;
-            padding: 25px;
-            border-radius: 12px;
-            margin: 15px 0;
-            box-shadow: 0 3px 12px #00000010;
-        }
-
-        footer {
-            background: #14243b;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        @media(max-width: 600px) {
-            .hero h1 {
-                font-size: 34px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahina Muthukumar | Analytics Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Inter,Arial,sans-serif;
+ background:#090d1a;color:#f4f5fc;
+ line-height:1.7
+}
+nav{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:22px 9%;background:#0d1324;
+ position:sticky;top:0;z-index:10;
+ border-bottom:1px solid #252b42
+}
+.logo{font-size:21px;font-weight:800;color:#a78bfa}
+nav a{color:#c5c9dc;text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:#a78bfa}
+.hero{padding:110px 10% 95px;
+ background:radial-gradient(ellipse at 80% 20%,#35205d 0%,transparent 45%)}
+.tag{color:#a78bfa;letter-spacing:3px;font-size:12px}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.15;margin:20px 0}
+.hero h1 span{color:#a78bfa}
+.hero h2{font-size:23px;color:#c7cbe0;font-weight:500}
+.hero p{max-width:650px;color:#aeb5ca;margin:22px 0}
+.btn{
+ display:inline-block;padding:12px 24px;border-radius:8px;
+ background:#8055d9;color:white;text-decoration:none;margin:10px 10px 0 0
+}
+.btn.outline{background:transparent;border:1px solid #8055d9}
+section{padding:75px 10%}
+.section-title{font-size:30px;margin-bottom:28px}
+.section-title span{color:#a78bfa}
+.about{color:#b9c0d5;max-width:850px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{
+ background:linear-gradient(145deg,#171e34,#101629);
+ border:1px solid #2a3451;border-radius:15px;padding:25px;
+ transition:.25s
+}
+.card:hover{transform:translateY(-5px);border-color:#9874ec}
+.card h3{color:#c4a9ff;margin-bottom:10px}
+.card p{color:#aeb6ca;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{
+ padding:10px 17px;background:#171e34;
+ border:1px solid #303957;border-radius:30px;color:#d8d9ed;font-size:14px
+}
+.date{color:#a78bfa;font-size:13px;margin-bottom:8px}
+footer{text-align:center;padding:30px;background:#0d1324;color:#939bb4}
+a{transition:.2s}
+@media(max-width:650px){
+ nav{padding:16px 5%;flex-wrap:wrap;gap:12px}
+ nav a{margin:0 8px 0 0;font-size:12px}
+ section{padding:55px 6%}
+ .hero{padding:75px 6%}
+}
+</style>
 </head>
 <body>
 
-<header>
-    <nav>
-        <strong>SHAHINA.</strong>
-        <div>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+<nav>
+ <div class="logo">SHAHINA.</div>
+ <div>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="tag">DATA • BUSINESS • TECHNOLOGY</div>
+ <h1>Hi, I'm <span>Shahina</span><br>Muthukumar.</h1>
+ <h2>Business Intelligence & Data Analyst</h2>
+ <p>
+  I transform complex data into meaningful insights
+  and business requirements into practical solutions.
+  Passionate about analytics, business intelligence
+  and technology.
+ </p>
+ <a class="btn" href="#projects">Explore My Work ↗</a>
+ <a class="btn outline" href="#contact">Let's Connect</a>
 </header>
 
-<section class="hero">
-    <h1>Hello, I'm Shahina.</h1>
-    <h2>Data & Business Analyst</h2>
-    <p>
-        I transform complex data into meaningful insights
-        and business problems into practical solutions.
-        Passionate about Business Intelligence, analytics
-        and technology.
-    </p>
+<section id="about">
+ <h2 class="section-title">About <span>Me</span></h2>
+ <p class="about">
+  I am a Master of Analytics graduate from RMIT University,
+  Melbourne, with professional experience across Business
+  Intelligence, Data Analytics and Software Development.
+  I have worked on Power BI dashboards, reporting automation,
+  stakeholder requirements, data validation and software delivery.
+  I enjoy turning business challenges into data-driven solutions.
+ </p>
 </section>
 
-<section class="section" id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a Master of Analytics graduate from RMIT University
-        with professional experience in Business Intelligence,
-        Data Analytics and Software Development.
-        I enjoy building dashboards, analysing data and
-        helping businesses make informed decisions.
-    </p>
+<section id="skills">
+ <h2 class="section-title">Technical <span>Skills</span></h2>
+ <div class="chips">
+  <span class="chip">Power BI</span>
+  <span class="chip">SQL</span>
+  <span class="chip">Python</span>
+  <span class="chip">Excel</span>
+  <span class="chip">R Programming</span>
+  <span class="chip">Qlik Sense</span>
+  <span class="chip">Metabase</span>
+  <span class="chip">DAX</span>
+  <span class="chip">Angular</span>
+  <span class="chip">TypeScript</span>
+  <span class="chip">Jira</span>
+  <span class="chip">Business Analysis</span>
+ </div>
 </section>
 
-<section class="section" id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span>Power BI</span>
-        <span>SQL</span>
-        <span>Python</span>
-        <span>Excel</span>
-        <span>R Programming</span>
-        <span>Qlik Sense</span>
-        <span>Data Visualisation</span>
-        <span>Business Analysis</span>
-        <span>Angular</span>
-    </div>
+<section id="projects">
+ <h2 class="section-title">Featured <span>Projects</span></h2>
+ <div class="grid">
+  <article class="card">
+   <h3>01. BI Dashboard Suite</h3>
+   <p>Interactive dashboard development and performance
+   visualisation using Power BI and R Shiny, including
+   business metrics and Spotify music trends.</p>
+   <p class="date">POWER BI • R SHINY</p>
+  </article>
+  <article class="card">
+   <h3>02. Database & Reporting</h3>
+   <p>Relational database design using Excel source data,
+   data transformation, SQL queries and custom reporting.</p>
+   <p class="date">SQL • EXCEL</p>
+  </article>
+  <article class="card">
+   <h3>03. Performance Analytics</h3>
+   <p>Capstone experience focused on performance dashboard
+   development for the Australian Institute of Family Studies.</p>
+   <p class="date">POWER BI • DATA ANALYSIS</p>
+  </article>
+ </div>
+ <p style="color:#929bb5;margin-top:20px;font-size:13px">
+  Detailed project documentation and demonstrations are being added.
+ </p>
 </section>
 
-<section class="section" id="projects">
-    <h2>Featured Projects</h2>
-
-    <div class="project">
-        <h3>Business Intelligence Dashboard</h3>
-        <p>Power BI dashboard development and business performance reporting.</p>
-    </div>
-
-    <div class="project">
-        <h3>Data Analytics & Visualisation</h3>
-        <p>Data exploration, analysis and insight generation using Python and R.</p>
-    </div>
-
-    <div class="project">
-        <h3>SQL Database & Reporting</h3>
-        <p>Database management, SQL queries and data validation.</p>
-    </div>
+<section id="experience">
+ <h2 class="section-title">Professional <span>Experience</span></h2>
+ <div class="grid">
+  <article class="card">
+   <div class="date">6 MONTHS</div>
+   <h3>Business Analyst</h3>
+   <p>Australian Institute of Family Studies</p>
+   <p>Developed four Power BI dashboards with 20+ performance
+   measures, gathered stakeholder requirements and supported
+   data governance improvements.</p>
+  </article>
+  <article class="card">
+   <div class="date">1 YEAR 10 MONTHS</div>
+   <h3>Software Developer / Program Analyst</h3>
+   <p>Cognizant</p>
+   <p>Contributed to an Angular and TypeScript chatbot UI,
+   requirements analysis, test cases and UAT.</p>
+  </article>
+  <article class="card">
+   <div class="date">1 YEAR</div>
+   <h3>Data Analyst</h3>
+   <p>TLX Tech Solutions</p>
+   <p>Created five Metabase and Qlik Sense dashboards,
+   automated Excel reporting and analysed logistics KPIs.</p>
+  </article>
+ </div>
 </section>
 
-<section class="section" id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: shahinamuthukumar@gmail.com</p>
-    <p>Location: Melbourne, Australia</p>
-    <p>GitHub: github.com/shahina-eng</p>
+<section>
+ <h2 class="section-title">Education & <span>Certifications</span></h2>
+ <div class="card">
+  <h3>Master of Analytics</h3>
+  <p>RMIT University, Melbourne | 2024–2025</p>
+  <br>
+  <h3>Bachelor of Engineering</h3>
+  <p>Electronics & Communication | 2017–2021</p>
+  <br>
+  <p>Certifications: Business Analysis Fundamentals,
+  Power BI Data Analyst Learning Path, SQL Certificate,
+  Scrum Fundamentals and Azure Fundamentals.</p>
+ </div>
+</section>
+
+<section id="contact">
+ <h2 class="section-title">Let's <span>Connect</span></h2>
+ <p style="color:#b9c0d5">Interested in analytics, business intelligence
+ and data-driven opportunities in Melbourne.</p>
+ <p style="margin-top:18px">Email: shahinamuthukumar@gmail.com</p>
+ <p>GitHub: github.com/shahina-eng</p>
+ <a class="btn" href="mailto:shahinamuthukumar@gmail.com">Contact Me ↗</a>
 </section>
 
 <footer>
-    <p>© 2026 Shahina Muthukumar | Analytics Portfolio</p>
+ © 2026 Shahina Muthukumar | Analytics Portfolio
 </footer>
 
 </body>
