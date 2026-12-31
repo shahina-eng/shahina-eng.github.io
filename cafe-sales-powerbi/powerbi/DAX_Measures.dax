@@ -1,0 +1,31 @@
+/*
+Cafe Sales & Profit Analysis
+Expected table name: CafeSales
+
+Create each formula from the semantic model:
+select CafeSales > New measure.
+*/
+
+Total Sales =
+SUM ( CafeSales[TotalSales] )
+
+Total Profit =
+SUM ( CafeSales[Profit] )
+
+Total Cost =
+SUM ( CafeSales[TotalCost] )
+
+Total Orders =
+DISTINCTCOUNT ( CafeSales[TransactionID] )
+
+Units Sold =
+SUM ( CafeSales[Quantity] )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Total Orders] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Sales] )
+
+Average Selling Price =
+DIVIDE ( [Total Sales], [Units Sold] )
