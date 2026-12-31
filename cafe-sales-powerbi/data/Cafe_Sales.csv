@@ -1,0 +1,61 @@
+TransactionID,TransactionDate,Product,Category,Quantity,UnitPrice,TotalSales,TotalCost,Profit,PaymentMethod,OrderType,Branch
+CAF-0046,2026-10-02,Chicken Sandwich,Food,1,8.50,8.50,3.70,4.80,Card,Takeaway,CBD
+CAF-0036,2026-10-03,Toastie,Food,4,7.20,28.80,11.60,17.20,Cash,Takeaway,Northside
+CAF-0008,2026-10-04,Iced Coffee,Cold Drinks,2,5.50,11.00,3.70,7.30,Card,Dine-in,CBD
+CAF-0009,2026-10-04,Latte,Coffee,1,4.80,4.80,1.55,3.25,Card,Takeaway,Northside
+CAF-0021,2026-10-04,Iced Coffee,Cold Drinks,3,5.50,16.50,5.55,10.95,Card,Takeaway,CBD
+CAF-0023,2026-10-04,Iced Coffee,Cold Drinks,1,5.50,5.50,1.85,3.65,Card,Dine-in,Northside
+CAF-0029,2026-10-04,Latte,Coffee,1,4.80,4.80,1.55,3.25,Mobile Pay,Takeaway,Northside
+CAF-0053,2026-10-07,Latte,Coffee,2,4.80,9.60,3.10,6.50,Card,Takeaway,CBD
+CAF-0014,2026-10-09,Latte,Coffee,1,4.80,4.80,1.55,3.25,Mobile Pay,Takeaway,Riverside
+CAF-0024,2026-10-10,Espresso,Coffee,1,3.50,3.50,0.95,2.55,Mobile Pay,Dine-in,Northside
+CAF-0011,2026-10-11,Chicken Sandwich,Food,2,8.50,17.00,7.40,9.60,Cash,Takeaway,CBD
+CAF-0017,2026-10-11,Iced Coffee,Cold Drinks,2,5.50,11.00,3.70,7.30,Card,Dine-in,Riverside
+CAF-0032,2026-10-11,Lemonade,Cold Drinks,1,4.20,4.20,1.10,3.10,Card,Takeaway,Riverside
+CAF-0054,2026-10-12,Iced Tea,Cold Drinks,1,4.50,4.50,1.25,3.25,Cash,Takeaway,Riverside
+CAF-0048,2026-10-16,Banana Bread,Bakery,3,4.20,12.60,4.65,7.95,Card,Dine-in,Riverside
+CAF-0051,2026-10-16,Lemonade,Cold Drinks,1,4.20,4.20,1.10,3.10,Card,Dine-in,CBD
+CAF-0003,2026-10-17,Iced Tea,Cold Drinks,1,4.50,4.50,1.25,3.25,Card,Takeaway,Northside
+CAF-0043,2026-10-17,Blueberry Muffin,Bakery,2,4.00,8.00,2.90,5.10,Mobile Pay,Takeaway,CBD
+CAF-0018,2026-10-18,Blueberry Muffin,Bakery,2,4.00,8.00,2.90,5.10,Card,Dine-in,Northside
+CAF-0034,2026-10-19,Cappuccino,Coffee,2,4.60,9.20,2.90,6.30,Card,Takeaway,Riverside
+CAF-0045,2026-10-20,Latte,Coffee,1,4.80,4.80,1.55,3.25,Cash,Dine-in,Northside
+CAF-0056,2026-10-20,Veggie Wrap,Food,3,7.80,23.40,9.60,13.80,Card,Dine-in,Northside
+CAF-0006,2026-10-21,Latte,Coffee,2,4.80,9.60,3.10,6.50,Card,Dine-in,CBD
+CAF-0010,2026-10-24,Latte,Coffee,2,4.80,9.60,3.10,6.50,Mobile Pay,Dine-in,Riverside
+CAF-0030,2026-10-25,Lemonade,Cold Drinks,1,4.20,4.20,1.10,3.10,Card,Takeaway,CBD
+CAF-0025,2026-10-26,Croissant,Bakery,3,3.80,11.40,3.90,7.50,Cash,Takeaway,Northside
+CAF-0050,2026-10-27,Espresso,Coffee,1,3.50,3.50,0.95,2.55,Card,Dine-in,Northside
+CAF-0031,2026-10-28,Espresso,Coffee,2,3.50,7.00,1.90,5.10,Card,Dine-in,Riverside
+CAF-0041,2026-10-28,Flat White,Coffee,1,4.70,4.70,1.50,3.20,Card,Takeaway,Riverside
+CAF-0020,2026-10-29,Chicken Sandwich,Food,2,8.50,17.00,7.40,9.60,Mobile Pay,Takeaway,Riverside
+CAF-0026,2026-11-01,Banana Bread,Bakery,3,4.20,12.60,4.65,7.95,Mobile Pay,Dine-in,Riverside
+CAF-0033,2026-11-01,Toastie,Food,2,7.20,14.40,5.80,8.60,Card,Takeaway,CBD
+CAF-0004,2026-11-03,Flat White,Coffee,2,4.70,9.40,3.00,6.40,Card,Takeaway,CBD
+CAF-0016,2026-11-03,Espresso,Coffee,1,3.50,3.50,0.95,2.55,Cash,Takeaway,Northside
+CAF-0037,2026-11-04,Cappuccino,Coffee,1,4.60,4.60,1.45,3.15,Card,Takeaway,Riverside
+CAF-0042,2026-11-04,Cappuccino,Coffee,1,4.60,4.60,1.45,3.15,Cash,Takeaway,CBD
+CAF-0039,2026-11-05,Chicken Sandwich,Food,1,8.50,8.50,3.70,4.80,Card,Dine-in,CBD
+CAF-0019,2026-11-06,Flat White,Coffee,2,4.70,9.40,3.00,6.40,Card,Takeaway,Northside
+CAF-0035,2026-11-07,Lemonade,Cold Drinks,1,4.20,4.20,1.10,3.10,Cash,Dine-in,Northside
+CAF-0013,2026-11-08,Blueberry Muffin,Bakery,1,4.00,4.00,1.45,2.55,Card,Takeaway,Northside
+CAF-0027,2026-11-08,Lemonade,Cold Drinks,2,4.20,8.40,2.20,6.20,Card,Takeaway,CBD
+CAF-0052,2026-11-11,Blueberry Muffin,Bakery,3,4.00,12.00,4.35,7.65,Card,Takeaway,Riverside
+CAF-0057,2026-11-12,Chicken Sandwich,Food,1,8.50,8.50,3.70,4.80,Card,Takeaway,CBD
+CAF-0047,2026-11-14,Lemonade,Cold Drinks,2,4.20,8.40,2.20,6.20,Cash,Dine-in,Northside
+CAF-0059,2026-11-14,Banana Bread,Bakery,2,4.20,8.40,3.10,5.30,Cash,Takeaway,CBD
+CAF-0060,2026-11-14,Lemonade,Cold Drinks,1,4.20,4.20,1.10,3.10,Card,Takeaway,CBD
+CAF-0022,2026-11-15,Flat White,Coffee,1,4.70,4.70,1.50,3.20,Card,Takeaway,CBD
+CAF-0002,2026-11-16,Latte,Coffee,2,4.80,9.60,3.10,6.50,Card,Takeaway,CBD
+CAF-0038,2026-11-19,Blueberry Muffin,Bakery,1,4.00,4.00,1.45,2.55,Card,Takeaway,CBD
+CAF-0001,2026-11-21,Iced Coffee,Cold Drinks,1,5.50,5.50,1.85,3.65,Mobile Pay,Dine-in,Riverside
+CAF-0012,2026-11-21,Veggie Wrap,Food,2,7.80,15.60,6.40,9.20,Card,Dine-in,CBD
+CAF-0005,2026-11-23,Croissant,Bakery,1,3.80,3.80,1.30,2.50,Mobile Pay,Takeaway,CBD
+CAF-0007,2026-11-24,Iced Tea,Cold Drinks,1,4.50,4.50,1.25,3.25,Card,Takeaway,Riverside
+CAF-0044,2026-11-24,Chicken Sandwich,Food,1,8.50,8.50,3.70,4.80,Card,Takeaway,CBD
+CAF-0015,2026-11-25,Veggie Wrap,Food,3,7.80,23.40,9.60,13.80,Mobile Pay,Dine-in,Riverside
+CAF-0028,2026-11-26,Chicken Sandwich,Food,1,8.50,8.50,3.70,4.80,Card,Takeaway,CBD
+CAF-0055,2026-11-26,Croissant,Bakery,2,3.80,7.60,2.60,5.00,Mobile Pay,Dine-in,CBD
+CAF-0058,2026-11-26,Espresso,Coffee,1,3.50,3.50,0.95,2.55,Cash,Takeaway,Northside
+CAF-0040,2026-11-28,Croissant,Bakery,1,3.80,3.80,1.30,2.50,Mobile Pay,Takeaway,Riverside
+CAF-0049,2026-11-29,Toastie,Food,2,7.20,14.40,5.80,8.60,Card,Takeaway,CBD
