@@ -40,7 +40,8 @@ Review sales, profit, product categories, regional performance and monthly trend
 ## Files
 - [Source CSV](data/Excel_Sales_Orders.csv)
 - [Portfolio summary](portfolio/PROJECT_SUMMARY.md)
+- [Excel build notes](workbook/Build_Notes.md)
 
-The Excel workbook is included in the downloadable project bundle and is being added to the repository.
+The completed Excel workbook is available in the project handoff as `Excel_Sales_Performance_Dashboard.xlsx`. To make it directly downloadable from GitHub, upload that workbook into this folder.
 
 **Data note:** All orders are fictional and generated for portfolio practice.
