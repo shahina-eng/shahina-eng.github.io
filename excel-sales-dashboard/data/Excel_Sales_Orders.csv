@@ -1,0 +1,125 @@
+OrderID,OrderDate,Region,SalesChannel,Salesperson,Product,Category,SubCategory,Quantity,UnitPrice,DiscountRate,Sales,Cost,Profit
+ORD-0049,2026-07-06,West,In-store,Jordan,Notebook Pack,Office,Stationery,2,12.00,0.10,21.60,8.00,13.60
+ORD-0106,2026-07-07,East,In-store,Casey,Wireless Mouse,Electronics,Accessories,1,28.00,0.00,28.00,12.00,16.00
+ORD-0030,2026-07-08,West,In-store,Casey,USB-C Hub,Electronics,Accessories,1,48.00,0.10,43.20,22.00,21.20
+ORD-0032,2026-07-08,East,In-store,Alex,USB-C Hub,Electronics,Accessories,2,48.00,0.05,91.20,44.00,47.20
+ORD-0048,2026-07-08,North,Wholesale,Taylor,Bluetooth Speaker,Electronics,Audio,3,68.00,0.05,193.80,99.00,94.80
+ORD-0104,2026-07-08,North,In-store,Jordan,Bluetooth Speaker,Electronics,Audio,3,68.00,0.15,173.40,99.00,74.40
+ORD-0108,2026-07-09,West,In-store,Riley,Laptop Stand,Office,Accessories,3,35.00,0.05,99.75,48.00,51.75
+ORD-0085,2026-07-11,South,Wholesale,Morgan,Notebook Pack,Office,Stationery,1,12.00,0.00,12.00,4.00,8.00
+ORD-0016,2026-07-12,North,Online,Casey,USB-C Hub,Electronics,Accessories,3,48.00,0.10,129.60,66.00,63.60
+ORD-0012,2026-07-13,South,Online,Jordan,Wireless Mouse,Electronics,Accessories,2,28.00,0.15,47.60,24.00,23.60
+ORD-0039,2026-07-14,North,Online,Casey,Desk Lamp,Office,Office,1,42.00,0.15,35.70,19.00,16.70
+ORD-0097,2026-07-16,South,In-store,Riley,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.15,18.70,8.00,10.70
+ORD-0103,2026-07-16,East,Wholesale,Taylor,Keyboard,Electronics,Accessories,1,59.00,0.00,59.00,28.00,31.00
+ORD-0024,2026-07-20,South,In-store,Jordan,USB-C Hub,Electronics,Accessories,4,48.00,0.05,182.40,88.00,94.40
+ORD-0078,2026-07-25,West,Online,Alex,Webcam,Electronics,Electronics,3,79.00,0.00,237.00,126.00,111.00
+ORD-0093,2026-07-25,South,In-store,Alex,Water Bottle,Lifestyle,Lifestyle,2,22.00,0.05,41.80,16.00,25.80
+ORD-0084,2026-07-28,South,In-store,Alex,Desk Lamp,Office,Office,1,42.00,0.00,42.00,19.00,23.00
+ORD-0002,2026-07-29,West,Wholesale,Morgan,Desk Lamp,Office,Office,2,42.00,0.00,84.00,38.00,46.00
+ORD-0071,2026-08-01,West,In-store,Casey,Laptop Stand,Office,Accessories,3,35.00,0.00,105.00,48.00,57.00
+ORD-0075,2026-08-05,West,Online,Jordan,Wireless Mouse,Electronics,Accessories,1,28.00,0.05,26.60,12.00,14.60
+ORD-0094,2026-08-07,South,In-store,Morgan,Notebook Pack,Office,Stationery,1,12.00,0.10,10.80,4.00,6.80
+ORD-0114,2026-08-09,North,Wholesale,Taylor,Keyboard,Electronics,Accessories,1,59.00,0.10,53.10,28.00,25.10
+ORD-0043,2026-08-10,West,In-store,Jordan,Wireless Mouse,Electronics,Accessories,1,28.00,0.00,28.00,12.00,16.00
+ORD-0054,2026-08-10,North,In-store,Casey,Wireless Mouse,Electronics,Accessories,3,28.00,0.10,75.60,36.00,39.60
+ORD-0100,2026-08-10,West,Wholesale,Taylor,Backpack,Lifestyle,Lifestyle,1,55.00,0.15,46.75,26.00,20.75
+ORD-0008,2026-08-11,East,Online,Taylor,Keyboard,Electronics,Accessories,4,59.00,0.00,236.00,112.00,124.00
+ORD-0096,2026-08-11,West,Online,Riley,Desk Lamp,Office,Office,1,42.00,0.00,42.00,19.00,23.00
+ORD-0044,2026-08-14,North,Wholesale,Morgan,Laptop Stand,Office,Accessories,1,35.00,0.15,29.75,16.00,13.75
+ORD-0019,2026-08-18,South,Online,Casey,Backpack,Lifestyle,Lifestyle,4,55.00,0.05,209.00,104.00,105.00
+ORD-0027,2026-08-18,South,Online,Morgan,Webcam,Electronics,Electronics,3,79.00,0.15,201.45,126.00,75.45
+ORD-0004,2026-08-21,North,Online,Casey,Webcam,Electronics,Electronics,2,79.00,0.00,158.00,84.00,74.00
+ORD-0025,2026-08-21,East,Online,Alex,Desk Lamp,Office,Office,1,42.00,0.05,39.90,19.00,20.90
+ORD-0095,2026-08-22,South,In-store,Jordan,USB-C Hub,Electronics,Accessories,1,48.00,0.05,45.60,22.00,23.60
+ORD-0058,2026-08-23,East,Wholesale,Taylor,Desk Lamp,Office,Office,2,42.00,0.15,71.40,38.00,33.40
+ORD-0069,2026-08-23,East,Wholesale,Casey,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.15,18.70,8.00,10.70
+ORD-0010,2026-08-25,East,Online,Taylor,Bluetooth Speaker,Electronics,Audio,4,68.00,0.00,272.00,132.00,140.00
+ORD-0086,2026-08-29,West,In-store,Morgan,Bluetooth Speaker,Electronics,Audio,1,68.00,0.00,68.00,33.00,35.00
+ORD-0066,2026-08-30,South,Online,Casey,Bluetooth Speaker,Electronics,Audio,3,68.00,0.10,183.60,99.00,84.60
+ORD-0003,2026-09-02,North,In-store,Riley,Laptop Stand,Office,Accessories,1,35.00,0.05,33.25,16.00,17.25
+ORD-0088,2026-09-05,West,Wholesale,Alex,Wireless Mouse,Electronics,Accessories,1,28.00,0.10,25.20,12.00,13.20
+ORD-0061,2026-09-09,North,Wholesale,Casey,Keyboard,Electronics,Accessories,3,59.00,0.10,159.30,84.00,75.30
+ORD-0112,2026-09-09,West,Wholesale,Jordan,Notebook Pack,Office,Stationery,1,12.00,0.00,12.00,4.00,8.00
+ORD-0074,2026-09-10,West,In-store,Morgan,Laptop Stand,Office,Accessories,3,35.00,0.00,105.00,48.00,57.00
+ORD-0047,2026-09-11,West,Online,Morgan,Desk Lamp,Office,Office,1,42.00,0.10,37.80,19.00,18.80
+ORD-0116,2026-09-16,West,Online,Taylor,Backpack,Lifestyle,Lifestyle,1,55.00,0.05,52.25,26.00,26.25
+ORD-0059,2026-09-18,West,In-store,Alex,USB-C Hub,Electronics,Accessories,3,48.00,0.15,122.40,66.00,56.40
+ORD-0077,2026-09-19,South,In-store,Casey,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.05,20.90,8.00,12.90
+ORD-0072,2026-09-20,North,Online,Taylor,Backpack,Lifestyle,Lifestyle,2,55.00,0.00,110.00,52.00,58.00
+ORD-0022,2026-09-21,West,Online,Alex,Wireless Mouse,Electronics,Accessories,2,28.00,0.00,56.00,24.00,32.00
+ORD-0045,2026-09-21,North,In-store,Jordan,Webcam,Electronics,Electronics,1,79.00,0.05,75.05,42.00,33.05
+ORD-0091,2026-09-25,East,Online,Casey,Desk Lamp,Office,Office,1,42.00,0.00,42.00,19.00,23.00
+ORD-0020,2026-09-28,South,In-store,Casey,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.00,22.00,8.00,14.00
+ORD-0050,2026-09-28,South,In-store,Riley,USB-C Hub,Electronics,Accessories,2,48.00,0.00,96.00,44.00,52.00
+ORD-0029,2026-09-29,West,In-store,Morgan,Backpack,Lifestyle,Lifestyle,4,55.00,0.00,220.00,104.00,116.00
+ORD-0036,2026-10-02,South,Wholesale,Riley,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.10,19.80,8.00,11.80
+ORD-0089,2026-10-03,East,Wholesale,Jordan,Keyboard,Electronics,Accessories,1,59.00,0.05,56.05,28.00,28.05
+ORD-0065,2026-10-05,North,Wholesale,Casey,Desk Lamp,Office,Office,3,42.00,0.00,126.00,57.00,69.00
+ORD-0015,2026-10-09,North,Wholesale,Alex,Bluetooth Speaker,Electronics,Audio,2,68.00,0.05,129.20,66.00,63.20
+ORD-0087,2026-10-09,North,Online,Riley,Keyboard,Electronics,Accessories,4,59.00,0.05,224.20,112.00,112.20
+ORD-0110,2026-10-10,North,Wholesale,Taylor,USB-C Hub,Electronics,Accessories,1,48.00,0.00,48.00,22.00,26.00
+ORD-0118,2026-10-11,South,Online,Morgan,Notebook Pack,Office,Stationery,1,12.00,0.00,12.00,4.00,8.00
+ORD-0055,2026-10-12,North,Wholesale,Riley,Backpack,Lifestyle,Lifestyle,2,55.00,0.15,93.50,52.00,41.50
+ORD-0026,2026-10-14,South,Wholesale,Morgan,Webcam,Electronics,Electronics,3,79.00,0.10,213.30,126.00,87.30
+ORD-0105,2026-10-14,South,Online,Alex,Bluetooth Speaker,Electronics,Audio,1,68.00,0.15,57.80,33.00,24.80
+ORD-0120,2026-10-16,East,Online,Taylor,Wireless Mouse,Electronics,Accessories,2,28.00,0.10,50.40,24.00,26.40
+ORD-0076,2026-10-20,East,Wholesale,Morgan,Notebook Pack,Office,Stationery,2,12.00,0.00,24.00,8.00,16.00
+ORD-0062,2026-10-22,South,In-store,Taylor,Keyboard,Electronics,Accessories,2,59.00,0.05,112.10,56.00,56.10
+ORD-0053,2026-10-24,East,Wholesale,Jordan,Laptop Stand,Office,Accessories,2,35.00,0.00,70.00,32.00,38.00
+ORD-0117,2026-10-26,East,Online,Taylor,Laptop Stand,Office,Accessories,2,35.00,0.10,63.00,32.00,31.00
+ORD-0070,2026-10-27,West,Wholesale,Riley,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.00,22.00,8.00,14.00
+ORD-0018,2026-10-28,South,Wholesale,Taylor,Desk Lamp,Office,Office,3,42.00,0.00,126.00,57.00,69.00
+ORD-0046,2026-10-28,North,Online,Morgan,Webcam,Electronics,Electronics,2,79.00,0.00,158.00,84.00,74.00
+ORD-0056,2026-10-29,North,In-store,Morgan,Laptop Stand,Office,Accessories,2,35.00,0.15,59.50,32.00,27.50
+ORD-0099,2026-10-29,West,Online,Alex,Laptop Stand,Office,Accessories,2,35.00,0.00,70.00,32.00,38.00
+ORD-0031,2026-10-31,East,Wholesale,Morgan,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.10,19.80,8.00,11.80
+ORD-0079,2026-11-01,East,Wholesale,Jordan,Notebook Pack,Office,Stationery,2,12.00,0.15,20.40,8.00,12.40
+ORD-0023,2026-11-02,East,Wholesale,Casey,Laptop Stand,Office,Accessories,2,35.00,0.15,59.50,32.00,27.50
+ORD-0082,2026-11-02,South,In-store,Jordan,Notebook Pack,Office,Stationery,1,12.00,0.10,10.80,4.00,6.80
+ORD-0052,2026-11-03,East,In-store,Riley,Bluetooth Speaker,Electronics,Audio,3,68.00,0.10,183.60,99.00,84.60
+ORD-0073,2026-11-04,South,In-store,Taylor,Desk Lamp,Office,Office,1,42.00,0.05,39.90,19.00,20.90
+ORD-0109,2026-11-05,South,In-store,Taylor,USB-C Hub,Electronics,Accessories,1,48.00,0.10,43.20,22.00,21.20
+ORD-0011,2026-11-07,South,Wholesale,Morgan,Backpack,Lifestyle,Lifestyle,1,55.00,0.15,46.75,26.00,20.75
+ORD-0042,2026-11-09,North,Wholesale,Alex,Keyboard,Electronics,Accessories,3,59.00,0.15,150.45,84.00,66.45
+ORD-0035,2026-11-11,West,In-store,Taylor,Keyboard,Electronics,Accessories,3,59.00,0.15,150.45,84.00,66.45
+ORD-0064,2026-11-13,East,Wholesale,Morgan,Webcam,Electronics,Electronics,4,79.00,0.10,284.40,168.00,116.40
+ORD-0107,2026-11-13,South,Wholesale,Casey,Keyboard,Electronics,Accessories,3,59.00,0.05,168.15,84.00,84.15
+ORD-0041,2026-11-14,North,Online,Casey,Keyboard,Electronics,Accessories,1,59.00,0.05,56.05,28.00,28.05
+ORD-0001,2026-11-15,South,In-store,Casey,Notebook Pack,Office,Stationery,2,12.00,0.00,24.00,8.00,16.00
+ORD-0060,2026-11-16,East,Wholesale,Jordan,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.10,19.80,8.00,11.80
+ORD-0068,2026-11-16,West,In-store,Casey,Bluetooth Speaker,Electronics,Audio,1,68.00,0.10,61.20,33.00,28.20
+ORD-0119,2026-11-17,North,In-store,Casey,USB-C Hub,Electronics,Accessories,1,48.00,0.05,45.60,22.00,23.60
+ORD-0005,2026-11-18,West,Wholesale,Riley,Bluetooth Speaker,Electronics,Audio,2,68.00,0.00,136.00,66.00,70.00
+ORD-0028,2026-11-20,North,In-store,Morgan,Wireless Mouse,Electronics,Accessories,1,28.00,0.15,23.80,12.00,11.80
+ORD-0017,2026-11-25,West,In-store,Alex,Webcam,Electronics,Electronics,2,79.00,0.10,142.20,84.00,58.20
+ORD-0034,2026-11-25,East,Wholesale,Morgan,Notebook Pack,Office,Stationery,3,12.00,0.05,34.20,12.00,22.20
+ORD-0090,2026-11-25,East,In-store,Alex,Desk Lamp,Office,Office,1,42.00,0.05,39.90,19.00,20.90
+ORD-0014,2026-11-26,North,In-store,Morgan,USB-C Hub,Electronics,Accessories,1,48.00,0.05,45.60,22.00,23.60
+ORD-0063,2026-11-28,East,Online,Morgan,Wireless Mouse,Electronics,Accessories,1,28.00,0.00,28.00,12.00,16.00
+ORD-0009,2026-11-30,North,In-store,Jordan,Backpack,Lifestyle,Lifestyle,2,55.00,0.00,110.00,52.00,58.00
+ORD-0037,2026-11-30,South,Wholesale,Riley,USB-C Hub,Electronics,Accessories,1,48.00,0.10,43.20,22.00,21.20
+ORD-0007,2026-12-01,East,Wholesale,Casey,Bluetooth Speaker,Electronics,Audio,3,68.00,0.15,173.40,99.00,74.40
+ORD-0021,2026-12-01,West,In-store,Casey,Laptop Stand,Office,Accessories,3,35.00,0.10,94.50,48.00,46.50
+ORD-0102,2026-12-01,North,Online,Alex,Wireless Mouse,Electronics,Accessories,3,28.00,0.05,79.80,36.00,43.80
+ORD-0013,2026-12-03,West,Online,Casey,Notebook Pack,Office,Stationery,2,12.00,0.10,21.60,8.00,13.60
+ORD-0080,2026-12-05,West,Wholesale,Alex,Backpack,Lifestyle,Lifestyle,2,55.00,0.00,110.00,52.00,58.00
+ORD-0113,2026-12-05,East,In-store,Taylor,Keyboard,Electronics,Accessories,1,59.00,0.10,53.10,28.00,25.10
+ORD-0033,2026-12-06,East,Online,Riley,Backpack,Lifestyle,Lifestyle,1,55.00,0.05,52.25,26.00,26.25
+ORD-0092,2026-12-06,West,Wholesale,Morgan,Webcam,Electronics,Electronics,3,79.00,0.10,213.30,126.00,87.30
+ORD-0111,2026-12-07,West,Wholesale,Morgan,Keyboard,Electronics,Accessories,4,59.00,0.00,236.00,112.00,124.00
+ORD-0115,2026-12-07,East,Online,Riley,Wireless Mouse,Electronics,Accessories,1,28.00,0.00,28.00,12.00,16.00
+ORD-0051,2026-12-13,West,Wholesale,Alex,USB-C Hub,Electronics,Accessories,1,48.00,0.00,48.00,22.00,26.00
+ORD-0006,2026-12-14,North,Wholesale,Riley,Water Bottle,Lifestyle,Lifestyle,1,22.00,0.10,19.80,8.00,11.80
+ORD-0101,2026-12-14,West,In-store,Casey,Water Bottle,Lifestyle,Lifestyle,3,22.00,0.00,66.00,24.00,42.00
+ORD-0083,2026-12-15,West,In-store,Riley,USB-C Hub,Electronics,Accessories,4,48.00,0.00,192.00,88.00,104.00
+ORD-0081,2026-12-17,West,In-store,Jordan,Webcam,Electronics,Electronics,2,79.00,0.00,158.00,84.00,74.00
+ORD-0098,2026-12-19,East,Wholesale,Taylor,Laptop Stand,Office,Accessories,2,35.00,0.15,59.50,32.00,27.50
+ORD-0040,2026-12-21,North,Online,Casey,Webcam,Electronics,Electronics,4,79.00,0.15,268.60,168.00,100.60
+ORD-0057,2026-12-23,East,Online,Riley,Bluetooth Speaker,Electronics,Audio,1,68.00,0.05,64.60,33.00,31.60
+ORD-0067,2026-12-25,South,Wholesale,Morgan,Backpack,Lifestyle,Lifestyle,1,55.00,0.10,49.50,26.00,23.50
+ORD-0038,2026-12-27,North,In-store,Jordan,Bluetooth Speaker,Electronics,Audio,1,68.00,0.00,68.00,33.00,35.00
+ORD-0040,2026-12-21,North,Online,Casey,Webcam,Electronics,Electronics,4,79.00,0.15,268.60,168.00,100.60
+ORD-0057,2026-12-23,East,Online,Riley,Bluetooth Speaker,Electronics,Audio,1,68.00,0.05,64.60,33.00,31.60
+ORD-0067,2026-12-25,South,Wholesale,Morgan,Backpack,Lifestyle,Lifestyle,1,55.00,0.10,49.50,26.00,23.50
+ORD-0038,2026-12-27,North,In-store,Jordan,Bluetooth Speaker,Electronics,Audio,1,68.00,0.00,68.00,33.00,35.00
