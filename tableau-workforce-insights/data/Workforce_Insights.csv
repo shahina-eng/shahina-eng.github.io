@@ -1,0 +1,121 @@
+EmployeeID,Department,JobRole,AgeBand,YearsAtCompany,MonthlyIncomeAUD,Overtime,JobSatisfaction,WorkLifeBalance,TrainingHoursLastYear,BusinessTravel,Attrition
+EMP-0001,Operations,Team Leader,25-34,3.3,5400,No,4,3,4,Rarely,No
+EMP-0002,Operations,Team Leader,35-44,0.9,8100,Yes,2,3,1,Sometimes,Yes
+EMP-0003,Operations,Operations Analyst,Under 25,4.5,9200,Yes,2,3,6,Sometimes,No
+EMP-0004,Operations,Operations Analyst,25-34,2.8,7300,No,3,4,5,Sometimes,No
+EMP-0005,Human Resources,HR Advisor,25-34,13.7,5400,No,3,3,4,Rarely,No
+EMP-0006,Sales,Sales Manager,35-44,12.0,6600,No,3,2,4,Sometimes,No
+EMP-0007,Sales,Sales Manager,35-44,0.7,8500,No,3,3,1,Sometimes,Yes
+EMP-0008,Technology,Data Analyst,45-54,14.7,7100,No,3,4,3,Rarely,No
+EMP-0009,Technology,Data Analyst,35-44,2.8,8900,No,4,2,3,Sometimes,Yes
+EMP-0010,Operations,Operations Analyst,55+,11.2,4100,Yes,4,2,3,Frequently,No
+EMP-0011,Sales,Account Manager,35-44,4.6,3800,No,3,3,5,Rarely,No
+EMP-0012,Sales,Sales Executive,35-44,3.6,7100,Yes,4,1,6,Rarely,No
+EMP-0013,Sales,Account Manager,45-54,1.1,6000,Yes,2,2,0,Sometimes,Yes
+EMP-0014,Technology,Developer,45-54,4.0,6800,Yes,3,2,6,Rarely,No
+EMP-0015,Operations,Team Leader,55+,11.1,4700,No,3,3,0,Sometimes,No
+EMP-0016,Operations,Coordinator,25-34,3.4,6000,No,3,1,1,Rarely,Yes
+EMP-0017,Operations,Team Leader,Under 25,2.0,5700,Yes,3,2,2,Frequently,No
+EMP-0018,Operations,Team Leader,25-34,4.8,5600,No,4,3,3,Rarely,No
+EMP-0019,Technology,IT Support,Under 25,5.6,7300,No,3,3,6,Sometimes,No
+EMP-0020,Technology,Data Analyst,45-54,15.8,4500,Yes,2,3,4,Sometimes,No
+EMP-0021,Technology,Data Analyst,35-44,12.3,4400,Yes,4,3,4,Sometimes,No
+EMP-0022,Sales,Sales Executive,35-44,11.6,5800,Yes,3,4,3,Rarely,Yes
+EMP-0023,Technology,Data Analyst,35-44,2.0,5200,No,4,2,3,Frequently,No
+EMP-0024,Operations,Operations Analyst,Under 25,2.6,6200,Yes,1,3,5,Rarely,Yes
+EMP-0025,Operations,Operations Analyst,35-44,0.2,6500,Yes,3,3,5,Rarely,No
+EMP-0026,Technology,Data Analyst,35-44,1.0,8500,Yes,4,4,3,Sometimes,No
+EMP-0027,Technology,Data Analyst,35-44,8.5,9100,No,2,3,2,Frequently,No
+EMP-0028,Operations,Operations Analyst,Under 25,2.3,6500,No,4,3,0,Sometimes,No
+EMP-0029,Human Resources,People Analyst,35-44,1.0,7200,Yes,3,3,3,Rarely,Yes
+EMP-0030,Technology,IT Support,25-34,4.1,7800,No,3,3,5,Sometimes,No
+EMP-0031,Operations,Coordinator,Under 25,10.0,7400,No,3,3,4,Rarely,No
+EMP-0032,Sales,Sales Executive,35-44,2.9,8200,No,4,3,3,Sometimes,Yes
+EMP-0033,Human Resources,People Analyst,45-54,1.8,6100,Yes,3,3,2,Sometimes,No
+EMP-0034,Sales,Sales Manager,55+,12.5,7600,No,4,3,2,Rarely,No
+EMP-0035,Human Resources,People Analyst,35-44,1.7,9900,No,2,3,6,Sometimes,No
+EMP-0036,Technology,Developer,35-44,1.2,6200,No,2,3,5,Rarely,Yes
+EMP-0037,Human Resources,Recruitment Specialist,35-44,8.2,7600,Yes,3,3,6,Rarely,No
+EMP-0038,Sales,Sales Manager,35-44,1.0,6100,No,2,3,4,Sometimes,No
+EMP-0039,Sales,Sales Executive,Under 25,2.9,5200,Yes,2,3,3,Rarely,Yes
+EMP-0040,Operations,Team Leader,35-44,10.5,5600,No,4,3,2,Rarely,No
+EMP-0041,Technology,IT Support,45-54,3.0,6700,Yes,2,3,4,Rarely,No
+EMP-0042,Technology,Data Analyst,45-54,18,6900,No,1,3,2,Sometimes,No
+EMP-0043,Technology,Data Analyst,35-44,1.3,8600,No,2,2,4,Rarely,No
+EMP-0044,Sales,Sales Executive,35-44,0.8,5300,Yes,2,3,0,Rarely,No
+EMP-0045,Technology,Data Analyst,25-34,10.3,5600,No,4,3,2,Rarely,No
+EMP-0046,Sales,Sales Manager,25-34,3.0,5600,Yes,3,3,6,Sometimes,No
+EMP-0047,Technology,IT Support,25-34,1.6,5500,No,3,2,3,Rarely,No
+EMP-0048,Sales,Sales Manager,25-34,18,8600,No,3,2,5,Rarely,No
+EMP-0049,Sales,Sales Executive,45-54,7.7,4600,Yes,4,3,5,Rarely,No
+EMP-0050,Sales,Account Manager,25-34,1.2,5000,No,2,1,3,Sometimes,No
+EMP-0051,Human Resources,Recruitment Specialist,35-44,5.4,5700,No,3,3,6,Rarely,No
+EMP-0052,Technology,Data Analyst,25-34,3.7,6100,Yes,3,3,3,Rarely,No
+EMP-0053,Sales,Sales Executive,35-44,1.9,9500,Yes,4,1,3,Rarely,Yes
+EMP-0054,Technology,IT Support,35-44,0.4,4900,Yes,3,3,5,Rarely,Yes
+EMP-0055,Sales,Account Manager,25-34,9.6,6400,No,3,3,2,Rarely,No
+EMP-0056,Technology,Developer,35-44,0.6,4200,No,3,3,3,Rarely,No
+EMP-0057,Sales,Sales Manager,55+,5.9,4200,No,4,3,2,Rarely,No
+EMP-0058,Operations,Operations Analyst,55+,5.1,7100,No,3,2,2,Frequently,No
+EMP-0059,Operations,Coordinator,35-44,0.2,4400,Yes,2,3,3,Rarely,No
+EMP-0060,Technology,Developer,45-54,3.3,7200,Yes,3,2,10,Rarely,No
+EMP-0061,Technology,IT Support,25-34,0.8,4200,No,3,3,3,Sometimes,No
+EMP-0062,Operations,Operations Analyst,35-44,3.2,5500,Yes,4,2,3,Rarely,No
+EMP-0063,Human Resources,People Analyst,55+,10.2,5800,Yes,4,3,3,Rarely,No
+EMP-0064,Sales,Sales Manager,25-34,0.4,8800,Yes,2,3,4,Rarely,No
+EMP-0065,Technology,Data Analyst,45-54,0.2,5600,No,4,4,6,Rarely,No
+EMP-0066,Sales,Account Manager,35-44,18,7600,No,4,3,2,Rarely,No
+EMP-0067,Sales,Sales Manager,Under 25,2.0,6800,Yes,4,3,2,Rarely,No
+EMP-0068,Operations,Coordinator,25-34,1.2,6900,No,3,2,0,Sometimes,No
+EMP-0069,Human Resources,Recruitment Specialist,35-44,9.9,6600,Yes,3,1,10,Frequently,No
+EMP-0070,Technology,IT Support,45-54,6.8,5600,Yes,1,2,6,Sometimes,No
+EMP-0071,Technology,Developer,25-34,1.6,6700,No,3,3,4,Sometimes,No
+EMP-0072,Human Resources,Recruitment Specialist,35-44,4.7,7600,No,2,3,8,Sometimes,No
+EMP-0073,Technology,IT Support,25-34,3.6,7200,No,4,3,5,Rarely,No
+EMP-0074,Technology,Data Analyst,25-34,3.1,7300,No,3,4,3,Sometimes,No
+EMP-0075,Operations,Coordinator,35-44,2.4,5700,No,2,3,4,Rarely,No
+EMP-0076,Sales,Sales Executive,25-34,2.3,6500,No,1,3,1,Sometimes,Yes
+EMP-0077,Sales,Account Manager,45-54,1.9,6500,No,2,3,4,Sometimes,Yes
+EMP-0078,Sales,Sales Executive,35-44,18,9200,No,3,4,4,Sometimes,No
+EMP-0079,Operations,Team Leader,35-44,11.4,9900,Yes,2,2,5,Frequently,No
+EMP-0080,Operations,Operations Analyst,25-34,4.1,6600,No,1,3,4,Sometimes,No
+EMP-0081,Technology,IT Support,Under 25,12.6,5100,Yes,4,1,4,Sometimes,Yes
+EMP-0082,Sales,Sales Executive,45-54,11.6,8600,Yes,2,4,3,Sometimes,No
+EMP-0083,Sales,Sales Executive,35-44,15.2,6300,No,4,3,2,Rarely,No
+EMP-0084,Technology,Data Analyst,45-54,2.4,9200,No,4,1,3,Sometimes,Yes
+EMP-0085,Sales,Sales Executive,45-54,1.2,9700,Yes,3,2,5,Frequently,Yes
+EMP-0086,Human Resources,Recruitment Specialist,25-34,1.2,8500,No,3,1,1,Frequently,No
+EMP-0087,Technology,IT Support,45-54,0.2,9300,No,3,4,10,Sometimes,Yes
+EMP-0088,Operations,Coordinator,35-44,1.5,5500,No,2,3,3,Rarely,Yes
+EMP-0089,Technology,Developer,55+,5.7,6300,No,2,3,3,Rarely,No
+EMP-0090,Sales,Sales Executive,45-54,4.0,9800,No,4,3,3,Sometimes,No
+EMP-0091,Human Resources,HR Advisor,55+,0.6,4200,Yes,3,3,2,Rarely,No
+EMP-0092,Sales,Sales Executive,55+,5.6,7100,No,4,3,1,Rarely,No
+EMP-0093,Technology,Developer,25-34,0.2,5300,No,2,4,2,Sometimes,No
+EMP-0094,Sales,Sales Manager,35-44,1.5,6500,Yes,1,2,4,Sometimes,Yes
+EMP-0095,Operations,Operations Analyst,Under 25,0.2,6800,No,2,4,4,Rarely,No
+EMP-0096,Technology,Data Analyst,45-54,3.0,3600,Yes,4,3,4,Rarely,No
+EMP-0097,Sales,Sales Executive,35-44,1.0,6300,No,4,4,5,Sometimes,No
+EMP-0098,Technology,IT Support,55+,1.8,3700,No,1,3,2,Rarely,No
+EMP-0099,Sales,Sales Executive,35-44,11.4,6100,No,3,4,2,Rarely,No
+EMP-0100,Technology,IT Support,35-44,1.4,7500,No,3,3,4,Frequently,No
+EMP-0101,Technology,Developer,25-34,3.8,8900,No,2,4,4,Frequently,No
+EMP-0102,Operations,Operations Analyst,45-54,3.6,6100,Yes,1,3,3,Sometimes,No
+EMP-0103,Sales,Sales Executive,45-54,0.9,5200,Yes,4,2,6,Sometimes,Yes
+EMP-0104,Sales,Sales Executive,25-34,5.7,9200,Yes,4,3,2,Rarely,No
+EMP-0105,Sales,Sales Executive,45-54,1.2,9500,No,2,2,6,Frequently,No
+EMP-0106,Operations,Team Leader,25-34,1.0,10000,Yes,1,3,6,Sometimes,Yes
+EMP-0107,Operations,Coordinator,25-34,4.2,6800,No,3,3,3,Frequently,No
+EMP-0108,Sales,Sales Manager,35-44,1.2,3400,Yes,3,4,3,Sometimes,No
+EMP-0109,Sales,Sales Manager,45-54,7.5,7400,No,4,3,6,Sometimes,No
+EMP-0110,Human Resources,Recruitment Specialist,25-34,18,4200,No,3,1,2,Rarely,No
+EMP-0111,Sales,Sales Executive,25-34,5.6,5700,No,4,4,4,Frequently,No
+EMP-0112,Sales,Sales Executive,25-34,0.4,5000,No,3,1,5,Rarely,No
+EMP-0113,Technology,Developer,25-34,0.6,5500,No,4,2,6,Rarely,No
+EMP-0114,Sales,Account Manager,35-44,7.1,7500,No,2,3,4,Sometimes,No
+EMP-0115,Human Resources,People Analyst,45-54,2.6,5500,No,3,3,2,Rarely,No
+EMP-0116,Technology,IT Support,45-54,2.5,5000,Yes,1,3,4,Sometimes,No
+EMP-0117,Operations,Operations Analyst,35-44,6.1,8300,No,2,1,6,Frequently,Yes
+EMP-0118,Operations,Coordinator,25-34,4.1,4200,No,4,4,0,Rarely,No
+EMP-0119,Sales,Sales Executive,55+,2.8,4400,No,2,3,1,Rarely,No
+EMP-0120,Human Resources,Recruitment Specialist,25-34,7.2,7600,No,3,3,1,Rarely,No
