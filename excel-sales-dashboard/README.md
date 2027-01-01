@@ -39,6 +39,7 @@ Review sales, profit, product categories, regional performance and monthly trend
 
 ## Files
 - [Source CSV](data/Excel_Sales_Orders.csv)
+- [Download Excel workbook](Excel_Sales_Performance_Dashboard.xlsx)
 - [Portfolio summary](portfolio/PROJECT_SUMMARY.md)
 - [Excel build notes](workbook/Build_Notes.md)
 
