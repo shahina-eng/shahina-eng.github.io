@@ -239,6 +239,154 @@ section {
     letter-spacing: 1px;
 }
 
+
+/* FEATURED PROJECTS — BALANCED CARD GRID */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.project-card {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 430px;
+    height: 100%;
+    padding: 26px;
+    background: linear-gradient(145deg, #171e34, #101629);
+    border: 1px solid #2a3451;
+    border-radius: 18px;
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.project-card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.project-card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #9874ec;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, .22);
+}
+
+.project-category {
+    min-height: 48px;
+    color: #a78bfa;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.65;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    min-height: 62px;
+    color: #c4a9ff;
+    font-size: 19px;
+    line-height: 1.45;
+    margin-bottom: 12px;
+}
+
+.project-description {
+    color: #b3bad0;
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 18px;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    min-height: 30px;
+    padding: 6px 10px;
+    margin-top: auto;
+    margin-bottom: 16px;
+    border: 1px solid #3c4664;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .035);
+    color: #c3c9dc;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .7px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.project-actions .btn {
+    display: inline-flex;
+    flex: 1 1 135px;
+    justify-content: center;
+    align-items: center;
+    min-height: 46px;
+    padding: 10px 13px;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.project-actions .btn.single {
+    flex: 0 1 190px;
+}
+
+@media (max-width: 1050px) {
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: auto;
+    }
+
+    .project-card,
+    .project-card:nth-child(4),
+    .project-card:nth-child(5) {
+        grid-column: auto;
+        min-height: 410px;
+    }
+}
+
+@media (max-width: 650px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .project-card,
+    .project-card:nth-child(4),
+    .project-card:nth-child(5) {
+        min-height: 0;
+        padding: 22px;
+    }
+
+    .project-category,
+    .project-card h3 {
+        min-height: 0;
+    }
+
+    .project-status {
+        margin-top: 4px;
+    }
+
+    .project-actions .btn {
+        flex-basis: 100%;
+    }
+}
+
 /* EDUCATION */
 
 .education-card {
@@ -439,107 +587,113 @@ footer {
         Featured <span>Projects</span>
     </h2>
 
-    <div class="grid">
+    <div class="project-grid">
 
-        <article class="card">
-            <div class="date">SQL • RETAIL ANALYTICS • HTML/CSS/JAVASCRIPT • POWER BI</div>
+        <article class="project-card">
+            <div class="project-category">SQL • Retail Analytics • HTML/CSS/JavaScript • Power BI</div>
             <h3>01. Retail Sales & Business Performance</h3>
-            <p>
-                Independent analysis of a sample Superstore transactions
-                dataset, with CSV-validated KPIs, SQL queries and an
-                interactive browser dashboard. A Power BI report is
-                included in the repository and is being reconciled
-                against the same source data.
+            <p class="project-description">
+                Independent analysis of a sample Superstore transactions dataset,
+                with CSV-validated KPIs, SQL queries and an interactive browser
+                dashboard. A Power BI report is included in the repository and
+                is being reconciled against the same source data.
             </p>
-            <p class="date">BROWSER DASHBOARD LIVE • POWER BI VALIDATION IN PROGRESS</p>
-            <a class="btn"
-               href="https://github.com/shahina-eng/retail-sales-analysis"
-               target="_blank"
-               rel="noopener noreferrer">GitHub Repository ↗</a>
-            <a class="btn outline"
-               href="https://shahina-eng.github.io/retail-sales-analysis/"
-               target="_blank"
-               rel="noopener noreferrer">Live Dashboard ↗</a>
+            <div class="project-status">Browser dashboard live • Power BI validation in progress</div>
+            <div class="project-actions">
+                <a class="btn"
+                   href="https://github.com/shahina-eng/retail-sales-analysis"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub Repository ↗</a>
+                <a class="btn outline"
+                   href="https://shahina-eng.github.io/retail-sales-analysis/"
+                   target="_blank"
+                   rel="noopener noreferrer">Live Dashboard ↗</a>
+            </div>
         </article>
 
-        <article class="card">
-            <div class="date">POWER BI • POWER QUERY • DAX</div>
-            <h3>02. Cafe Sales & Profit Analysis</h3>
-            <p>
-                A compact Power BI case study using a fictional cafe
-                transactions dataset to explore sales, profit, product
-                categories, branch performance and payment methods.
+        <article class="project-card">
+            <div class="project-category">Power BI • Power Query • DAX</div>
+            <h3>02. Café Sales & Profit Analysis</h3>
+            <p class="project-description">
+                A compact Power BI case study using a fictional café transactions
+                dataset to explore sales, profit, product categories, branch
+                performance and payment methods.
             </p>
-            <p class="date">POWER BI REPORT IN DEVELOPMENT • SYNTHETIC DATA</p>
-            <a class="btn"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/cafe-sales-powerbi"
-               target="_blank"
-               rel="noopener noreferrer">GitHub Project Files ↗</a>
+            <div class="project-status">Power BI report in development • Synthetic data</div>
+            <div class="project-actions">
+                <a class="btn"
+                   href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/cafe-sales-powerbi"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub Project Files ↗</a>
+                <a class="btn outline"
+                   href="https://github.com/shahina-eng/shahina-eng.github.io/blob/main/cafe-sales-powerbi/README.md"
+                   target="_blank"
+                   rel="noopener noreferrer">Project Overview ↗</a>
+            </div>
         </article>
 
-        <article class="card">
-            <div class="date">EXCEL • FORMULAS • CHARTS • SALES ANALYSIS</div>
+        <article class="project-card">
+            <div class="project-category">Excel • Formulas • Charts • Sales Analysis</div>
             <h3>03. Excel Sales Performance Dashboard</h3>
-            <p>
-                An Excel dashboard built from 120 fictional orders.
-                Uses structured data, SUMIF/SUMIFS analysis, KPI
-                calculations and charts to compare category sales,
-                regional performance and monthly trends.
+            <p class="project-description">
+                An Excel dashboard built from 120 fictional orders. Uses
+                structured data, SUMIF/SUMIFS analysis, KPI calculations and
+                charts to compare category sales, regional performance and
+                monthly trends.
             </p>
-            <p class="date">EXCEL WORKBOOK CREATED • PRACTICE DATA</p>
-            <a class="btn"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/excel-sales-dashboard"
-               target="_blank"
-               rel="noopener noreferrer">GitHub Project Files ↗</a>
-            <a class="btn outline"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/blob/main/excel-sales-dashboard/README.md"
-               target="_blank"
-               rel="noopener noreferrer">Project Overview ↗</a>
-                    <a class="btn"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/raw/refs/heads/main/excel-sales-dashboard/Excel_Sales_Performance_Dashboard.xlsx"
-               target="_blank"
-               rel="noopener noreferrer">Download Excel Report ↗</a>
-</article>
+            <div class="project-status">Excel workbook created • Practice data</div>
+            <div class="project-actions">
+                <a class="btn"
+                   href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/excel-sales-dashboard"
+                   target="_blank"
+                   rel="noopener noreferrer">Project Files ↗</a>
+                <a class="btn outline"
+                   href="https://github.com/shahina-eng/shahina-eng.github.io/raw/refs/heads/main/excel-sales-dashboard/Excel_Sales_Performance_Dashboard.xlsx"
+                   target="_blank"
+                   rel="noopener noreferrer">Download Excel ↗</a>
+            </div>
+        </article>
 
-        <article class="card">
-            <div class="date">TABLEAU • WORKFORCE ANALYTICS • DATA VISUALISATION</div>
+        <article class="project-card">
+            <div class="project-category">Tableau • Workforce Analytics • Data Visualisation</div>
             <h3>04. Workforce Insights & Retention</h3>
-            <p>
-                A Tableau case study planned around a fictional
-                employee dataset, exploring attrition by department,
-                overtime, tenure, satisfaction and work-life balance.
+            <p class="project-description">
+                A Tableau case study using a fictional employee dataset to explore
+                attrition by department, overtime, tenure, job satisfaction and
+                work-life balance.
             </p>
-            <p class="date">TABLEAU BUILD IN PROGRESS • SYNTHETIC DATA</p>
-            <a class="btn"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/tableau-workforce-insights"
-               target="_blank"
-               rel="noopener noreferrer">GitHub Project Files ↗</a>
-                    <a class="btn"
-               href="https://github.com/shahina-eng/shahina-eng.github.io/blob/main/tableau-workforce-insights/README.md"
-               target="_blank"
-               rel="noopener noreferrer">Project Guide ↗</a>
-            <a class="btn outline"
-               href="https://raw.githubusercontent.com/shahina-eng/shahina-eng.github.io/main/tableau-workforce-insights/data/Workforce_Insights.csv"
-               target="_blank"
-               rel="noopener noreferrer">Download Dataset ↗</a>
-</article>
+            <div class="project-status">Tableau build in progress • Synthetic data</div>
+            <div class="project-actions">
+                <a class="btn"
+                   href="https://github.com/shahina-eng/shahina-eng.github.io/tree/main/tableau-workforce-insights"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub Project Files ↗</a>
+                <a class="btn outline"
+                   href="https://raw.githubusercontent.com/shahina-eng/shahina-eng.github.io/main/tableau-workforce-insights/data/Workforce_Insights.csv"
+                   target="_blank"
+                   rel="noopener noreferrer">Download Dataset ↗</a>
+            </div>
+        </article>
 
-        <article class="card">
-            <div class="date">POWER BI • DATA ANALYSIS</div>
+        <article class="project-card">
+            <div class="project-category">Power BI • Data Analysis • Capstone</div>
             <h3>05. Performance Analytics</h3>
-            <p>
-                Capstone experience focused on performance dashboard
-                development for the Australian Institute of Family
-                Studies, including stakeholder requirements and
-                reporting measures.
+            <p class="project-description">
+                Capstone experience focused on performance dashboard development
+                for the Australian Institute of Family Studies, including
+                stakeholder requirements and reporting measures.
             </p>
+            <div class="project-status">Professional capstone experience</div>
+            <div class="project-actions">
+                <a class="btn outline single" href="#experience">View Experience ↗</a>
+            </div>
         </article>
 
     </div>
 
-    <p style="color:#929bb5;margin-top:20px;font-size:13px">
-        Independent projects are labelled separately from professional
-        and capstone experience. Synthetic datasets are clearly identified.
+    <p style="color:#929bb5;margin-top:22px;font-size:13px">
+        Independent projects are labelled separately from professional and
+        capstone experience. Synthetic datasets are clearly identified.
     </p>
 
 </section>
