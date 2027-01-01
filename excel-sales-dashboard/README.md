@@ -10,7 +10,7 @@ Review sales, profit, product categories, regional performance and monthly trend
 | KPI | Value |
 |---|---:|
 | Orders | 120 |
-| Units sold | 230 |
+| Units sold | 203 |
 | Sales | $10,428.90 |
 | Cost | $5,298.00 |
 | Profit | $5,130.90 |
