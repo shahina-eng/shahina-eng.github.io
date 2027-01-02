@@ -412,6 +412,141 @@ section {
     margin-bottom: 8px;
 }
 
+/* CONTACT FORM */
+
+#contact .contact-intro {
+    max-width: 800px;
+    color: #b9c0d5;
+    font-size: 17px;
+    margin: -8px 0 30px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: 34px;
+    align-items: start;
+}
+
+.contact-details,
+.contact-form {
+    padding: 30px;
+    background: linear-gradient(145deg, #171e34, #101629);
+    border: 1px solid #2a3451;
+    border-radius: 18px;
+}
+
+.contact-details h3 {
+    color: #c4a9ff;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.contact-details > p {
+    color: #b9c0d5;
+    margin-bottom: 28px;
+}
+
+.contact-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 15px 0;
+    border-top: 1px solid #2a3451;
+}
+
+.contact-label {
+    color: #a78bfa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.contact-detail a {
+    color: #e4e7f3;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail a:hover {
+    color: #a78bfa;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 17px;
+}
+
+.form-field label {
+    color: #e4e7f3;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #3a4564;
+    border-radius: 9px;
+    background: #0c1222;
+    color: #f4f5fc;
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: #7f89a3;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, .13);
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact-submit {
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+.contact-status {
+    color: #b9c0d5;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.contact-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+@media (max-width: 750px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .contact-details,
+    .contact-form {
+        padding: 22px;
+    }
+}
+
 footer {
     text-align: center;
     padding: 30px;
@@ -814,30 +949,75 @@ footer {
         Let's <span>Connect</span>
     </h2>
 
-    <p>
-        Interested in analytics, business intelligence
-        and data-driven opportunities in Melbourne.
+    <p class="contact-intro">
+        Interested in analytics, business intelligence and data-driven opportunities in Melbourne?
+        Send me a message using the form and I'll get back to you.
     </p>
 
-    <p>
-        Email: shahinamuthukumar@gmail.com
-    </p>
+    <div class="contact-layout">
 
-    <p>
-        GitHub: github.com/shahina-eng
-    </p>
+        <div class="contact-details">
+            <h3>Let's talk about opportunities</h3>
+            <p>
+                I'm open to suitable Business Analyst, Data Analyst and Business Intelligence
+                opportunities in Melbourne.
+            </p>
 
-    <a class="btn"
-       href="mailto:shahinamuthukumar@gmail.com">
-        Contact Me ↗
-    </a>
+            <div class="contact-detail">
+                <span class="contact-label">EMAIL</span>
+                <a href="mailto:shahinamuthukumar@gmail.com">shahinamuthukumar@gmail.com</a>
+            </div>
 
-    <a class="btn outline"
-       href="https://www.linkedin.com/in/shahinamuthukumar"
-       target="_blank"
-       rel="noopener noreferrer">
-        LinkedIn ↗
-    </a>
+            <div class="contact-detail">
+                <span class="contact-label">GITHUB</span>
+                <a href="https://github.com/shahina-eng" target="_blank" rel="noopener noreferrer">github.com/shahina-eng ↗</a>
+            </div>
+
+            <div class="contact-detail">
+                <span class="contact-label">LINKEDIN</span>
+                <a href="https://www.linkedin.com/in/shahinamuthukumar" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+            </div>
+        </div>
+
+        <form class="contact-form"
+              action="https://formsubmit.co/shahinamuthukumar@gmail.com"
+              method="POST">
+
+            <input type="hidden" name="_subject" value="New portfolio enquiry - Shahina">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://shahina-eng.github.io/?contact=success#contact">
+
+            <div class="contact-honeypot" aria-hidden="true">
+                <label for="contact-company">Leave this field empty</label>
+                <input id="contact-company" type="text" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" type="text" name="name" placeholder="Enter your name" autocomplete="name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="contact-email">Your email</label>
+                <input id="contact-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-field">
+                <label for="contact-subject">Subject</label>
+                <input id="contact-subject" type="text" name="subject" placeholder="e.g. Business Analyst opportunity" required>
+            </div>
+
+            <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button class="btn contact-submit" type="submit">Send Message ↗</button>
+            <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
 
 </section>
 
@@ -846,6 +1026,19 @@ footer {
 <footer>
     © 2026 Shahina Muthukumar | Analytics Portfolio
 </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const params = new URLSearchParams(window.location.search);
+    const status = document.getElementById("contact-status");
+
+    if (params.get("contact") === "success" && status) {
+        status.textContent = "Thank you for your message. Your enquiry has been submitted.";
+        status.style.color = "#a7e3c0";
+        window.history.replaceState({}, document.title, window.location.pathname + "#contact");
+    }
+});
+</script>
 
 </body>
 </html>
